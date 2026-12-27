@@ -175,3 +175,10 @@ Lakshya S Deshkulkarni
 Developed as a computer vision and basketball movement analysis project.
 
 
+
+## Application Screenshots
+
+### Landing Page
+
+![Landing Page](assets/screenshots/landing-page.png)
+
