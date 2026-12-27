@@ -1,0 +1,34 @@
+﻿# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Personal video files
+videos/*
+!videos/.gitkeep
+
+# Generated outputs
+output/*
+!output/.gitkeep
+
+# Temporary inspection folders
+comparison_frames/
+final_shot_inspection/
+inspection_frames/
+landmark_inspection/
+landmark_overlay/
+
+# Local test and backup files
+*_backup.py
+shot_analysis_results.csv
+shot_analysis_lite_results.csv
+angular_velocity_graph.png
+elbow_angle_graph.png
+frame_250_original.png
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
